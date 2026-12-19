@@ -25,7 +25,7 @@ authors:
     given-names: J. Fraser
     affiliation: "Fisher Drug Discovery Resource Center, The Rockefeller University"
     email: fglickman@rockefeller.edu
-    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: add if available
+    orcid: "https://orcid.org/0000-0002-6706-4039"
 repository-code: "https://github.com/glickfr1/DDRC-DRC-analysis"
 url: "https://www.rockefeller.edu/ddrc/data-analysis-tools/"
 version: "1.0.0"
