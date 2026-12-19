@@ -28,9 +28,8 @@ authors:
     # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: add if available
 repository-code: "https://github.com/glickfr1/DDRC-DRC-analysis"
 url: "https://www.rockefeller.edu/ddrc/data-analysis-tools/"
-# version and date-released intentionally omitted: this repository has no
-# release or tag yet. Add both once v1.0.0 is tagged, and keep them in step
-# with the version named on the DDRC website.
+version: "1.0.0"
+date-released: "2026-12-18"
 # PolyForm Noncommercial 1.0.0 has no SPDX identifier, so `license-url` is used
 # in place of `license`. Both are valid CFF 1.2.0 fields.
 license-url: "https://polyformproject.org/licenses/noncommercial/1.0.0"
