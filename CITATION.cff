@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "DDRC Dose-Response Analysis Tool"
+abstract: >-
+  A command-line Python tool that fits four-parameter logistic (4PL)
+  concentration-response curves to dose-response data, scores curve quality,
+  and produces an Excel workbook with per-compound results, fitted-curve plots
+  and plate heatmaps. Reports IC50, chi-square, area under the curve, curve
+  class, fit confidence and the DDRC Curve Score.
+type: software
+authors:
+  - family-names: Larson
+    given-names: Chloe
+    affiliation: "Fisher Drug Discovery Resource Center, The Rockefeller University"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: add if available
+  - family-names: Curreli
+    given-names: Francesca
+    affiliation: "Fisher Drug Discovery Resource Center, The Rockefeller University"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: add if available
+  - family-names: Carvallo-Torres
+    given-names: Loreto
+    affiliation: "Fisher Drug Discovery Resource Center, The Rockefeller University"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: add if available
+  - family-names: Glickman
+    given-names: J. Fraser
+    affiliation: "Fisher Drug Discovery Resource Center, The Rockefeller University"
+    email: fglickman@rockefeller.edu
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: add if available
+repository-code: "https://github.com/glickfr1/DDRC-DRC-analysis"
+url: "https://www.rockefeller.edu/ddrc/data-analysis-tools/"
+# version and date-released intentionally omitted: this repository has no
+# release or tag yet. Add both once v1.0.0 is tagged, and keep them in step
+# with the version named on the DDRC website.
+# PolyForm Noncommercial 1.0.0 has no SPDX identifier, so `license-url` is used
+# in place of `license`. Both are valid CFF 1.2.0 fields.
+license-url: "https://polyformproject.org/licenses/noncommercial/1.0.0"
+keywords:
+  - dose-response
+  - concentration-response
+  - four-parameter logistic
+  - IC50
+  - curve fitting
+  - drug discovery
+  - high-throughput screening
+identifiers:
+  - type: other
+    value: "RRID:SCR_020985"
+    description: "Fisher Drug Discovery Resource Center, The Rockefeller University"

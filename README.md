@@ -5,13 +5,15 @@ Developed by Chloe Larson, Francesca Curreli, Loreto Carvallo-Torres, and J. Fra
 Copyright © 2026 The Rockefeller University.
 ## License
 
-This software is licensed under the **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)**.
+This software is distributed under the **[PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)**. See [`LICENSE.md`](LICENSE.md) for the full license text.
 
-For licensing inquiries or requests for permissions beyond the terms of this license, please contact the Fisher Drug Discovery Resource Center by opening an Issue in this GitHub repository.
+In short: you may use, modify and redistribute this software for any **noncommercial** purpose. Use by universities, academic medical centres, government institutions and other public research or nonprofit organizations is permitted regardless of how that work is funded.
+
+**Commercial use requires a separate license.** For commercial licensing, contact The Rockefeller University's Office of Technology Transfer.
+
+Note that this is a source-available, not an open-source, license: it restricts the field of use, so it does not meet the Open Source Initiative definition and GitHub will not display an open-source license badge for it.
 
 ## What does this tool do?
-
-This tool takes raw high-throughput screening (HTS) measurements and a separate compound database, links the two files by plate + well, and produces normalized screening results.
 
 The **DDRC Dose-Response Analysis Tool** is a command-line Python program for analyzing compound dose-response data. It summarizes replicate measurements, fits four-parameter logistic (4PL) dose-response curves, calculates IC50 and other curve metrics, generates individual curve plots and plate maps, and produces an Excel summary workbook.
 
