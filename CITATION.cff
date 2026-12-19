@@ -41,7 +41,14 @@ keywords:
   - curve fitting
   - drug discovery
   - high-throughput screening
+doi: "10.5281/zenodo.25402127"
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25402127"
+    description: "Concept DOI; always resolves to the latest archived version"
+  - type: doi
+    value: "10.5281/zenodo.25402128"
+    description: "Version DOI for v1.0.0"
   - type: other
     value: "RRID:SCR_020985"
     description: "Fisher Drug Discovery Resource Center, The Rockefeller University"
